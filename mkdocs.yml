@@ -1,4 +1,5 @@
-site_name: My Blog
+site_name: My Database Blog
+site_url: https://github.com/kaare1/my-database-blog
 theme:
   name: material
   features:
