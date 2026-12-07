@@ -1,0 +1,28 @@
+.grid-diagram svg {
+    display: block;
+    width: 100%;
+    max-width: 8rem;
+    height: auto;
+    overflow: hidden;
+}
+.grid-diagram .lines {
+    fill: none;
+    stroke: #333;
+    stroke-width: 0.05;
+}
+.grid-diagram .cell-empty {
+    fill: white;
+}
+.grid-diagram .cell-obstacle {
+    fill: black;
+}
+.grid-diagram .path {
+    fill: none;
+    stroke: red;
+    stroke-width: 0.12;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.grid-diagram .start {
+    fill: red;
+}

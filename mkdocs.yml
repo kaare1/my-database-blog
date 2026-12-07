@@ -1,0 +1,22 @@
+site_name: My Blog
+theme:
+  name: material
+  features:
+    - navigation.sections
+extra_css:
+  - assets/grid.css
+hooks:
+  - hooks/grid.py
+plugins:
+  - blog:
+      blog_dir: .
+      archive_date_format: yyyy
+      archive_url_date_format: yyyy
+      post_url_format: "{slug}"
+  - search
+  - tags
+markdown_extensions:
+  - md_in_html
+nav:
+  - index.md
+
